@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RB-developer portfolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: blue;
+            color: violet;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            height: 80px;
+            background-color: #072253d5;
+
+        }
+
+        nav ul li {
+            list-style: none;
+            margin: 0 23px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: white;
+
+        }
+
+        nav ul li a:hover {
+            text-decoration: none;
+            color: rgba(172, 95, 95, 0.781);
+            font-size: 1rem;
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+        }
+
+        main hr {
+            margin: 60px 84px;
+            border: 0;
+            height: 0.2rem;
+            background-color: violet;
+        }
+
+        .left {
+            font-size: 1.5rem;
+        }
+
+        .firstsection {
+            justify-content: space-around;
+            display: flex;
+            margin: 23px 0;
+
+        }
+
+        .firstsection>div {
+            width: 30%;
+        }
+
+        .leftsection {
+
+            font-size: 3rem;
+            flex-direction: column;
+            padding: 23px;
+            display: flex;
+            justify-content: space-around
+        }
+
+        .rightsection img {
+            width: 100%;
+        }
+
+        .purple {
+            color: rgb(88, 58, 116);
+        }
+
+        .texgrey {
+            font-size: 1.2rem;
+        }
+
+
+
+
+        #element {
+            color: yellow;
+            display: flex;
+        }
+
+        .secondsection {
+            max-width: 51vw;
+            margin: auto;
+            height: 77vh;
+            margin-left: 163px
+        }
+
+        .secondsection .box {
+            background-color: white;
+            justify-content: space-evenly;
+            height: 2px;
+            margin: 56px 0;
+            display: inline-flex;
+        }
+
+        .secondsection .box .verical {
+            width: 1px;
+            height: 93px;
+            background-color: white;
+            margin: 0 100px;
+        }
+
+        .img {
+            width: 40px;
+            position: relative;
+            top: -32px;
+            left: -9px;
+
+
+        }
+
+        .vertical-text {
+            position: relative;
+            top: 75px;
+            width: 150px;
+            margin-left: -110px;
+            margin-top: 20px;
+
+        }
+
+        .vertical-desc {
+            position: relative;
+            display: block;
+            top: 160px;
+            margin-left: -150px;
+            width: 150px;
+            font-size: 25px;
+            overflow: word-wrap;
+        }
+
+        .photo .pht {
+            width: 600px;
+            height: auto;
+            position: absolute;
+            right: 50px;
+            top: 560px;
+        }
+
+        .photo {
+            display: flex;
+        }
+
+        .pht {
+            width: 120px;
+            height: 120px;
+        }
+
+        footer {
+            background-color: rgba(99, 30, 209, 0.76);
+
+        }
+
+        .first {
+            justify-content: center;
+            align-items: center;
+            display: flex;
+            font-size: 2rem;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="left">RABI-portfolio</div>
+            <div class="right">
+                <ul>
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/">About</a></li>
+                    <li><a href="/">Services</a></li>
+                    <li><a href="/">project</a></li>
+                    <li><a href="/">Contact</a></li>
+                </ul>
+            </div>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section class="firstsection">
+            <div class="leftsection">hii My self <span class="purple">Rabi</span>
+
+                <div>and i am a passionate</div>
+                <div>web developer</div>
+                <span id="element"></span>
+
+            </div>
+
+            <div class="rightsection">
+                <img src="https://www.kindpng.com/picc/m/4-41514_developer-png-transparent-png.png" />
+            </div>
+        </section>
+        <hr>
+        <div class="secondsection">
+            <span class="texgrey">
+                what i have done so far</span>
+            <h1>WORK EXPERIENCE</h1>
+
+            <div class="box">
+                <!-- Work experience details would go here -->
+
+                <div class="verical">
+                    <img class="img" src="IMG-20251120-WA0042.png" alt="">
+                </div>
+                <div class="vertical-text">
+                    <h2>Web Development</h2>
+
+                </div>
+                <div class="vertical-desc">
+                    Lorem
+                    ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quod.
+
+                </div>
+
+                <div class="verical">
+                    <img class="img" src="IMG-20251120-WA0042.png" alt="">
+                </div>
+                <div class="vertical-text">
+                    <h2>BackEnd</h2>
+
+                </div>
+                <div class="vertical-desc">
+                    Lorem
+                    ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quod.
+
+                </div>
+                <div class="photo">
+                    <img class="pht" src="rabi2.png" alt="">
+                </div>
+            </div>
+
+
+        </div>
+        <footer>
+            <div class="fotter">
+                <div class="first">
+                    <h3>Rabi ! portfolio</h3>
+                </div>
+                <div class="second"></div>
+                <div class="third"></div>
+                <div class="fourth"></div>
+            </div>
+        </footer>
+
+        </div>
+    </main>
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script>
+        var typed = new Typed('#element', {
+            strings: ['web developer', 'video editor.', 'graphic designer.'],
+            loop: true,
+            typeSpeed: 60,
+        });
+    </script>
+</body>
+
+</html>
